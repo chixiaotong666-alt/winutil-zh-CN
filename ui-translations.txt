@@ -1,0 +1,182 @@
+Remove the App from Selection|从已选列表中移除此软件
+Preset key: |预设标识：
+Queued operations|排队中的操作
+Nothing is running. $QueuedCount queued operation(s) will be discarded.`n`nClose WinUtil anyway?|当前没有任务运行，将丢弃 $QueuedCount 个排队操作。`n`n仍要关闭 WinUtil 吗？
+`n$QueuedCount queued operation(s) will be discarded.`n|`n将丢弃 $QueuedCount 个排队操作。`n
+$RunningJob is still running|$RunningJob 仍在运行
+Stopping $RunningJob|正在停止 $RunningJob
+Installing Chocolatey|正在安装 Chocolatey
+Installing PowerShell 7|正在安装 PowerShell 7
+Running the profile setup|正在运行配置安装程序
+Select Windows 11 ISO|选择 Windows 11 ISO 镜像
+File size: $fileSizeGB GB|文件大小：$fileSizeGB GB
+Please select an ISO file first.|请先选择一个 ISO 镜像文件。
+No ISO Selected|尚未选择 ISO 镜像
+Mounting ISO|正在挂载 ISO 镜像
+Mounting ISO...|正在挂载 ISO 镜像……
+The previously verified ISO is still mounted and could not be dismounted:`n`n$previous`n`nDismount it yourself, then select an ISO again.|之前验证的 ISO 仍处于挂载状态，无法卸载：`n`n$previous`n`n请手动卸载该镜像，然后重新选择 ISO 文件。
+Previous ISO Still Mounted|之前的 ISO 仍在挂载
+Verifying ISO contents...|正在验证 ISO 内容……
+This does not appear to be a valid Windows ISO.`n`ninstall.wim / install.esd was not found.|这似乎不是有效的 Windows ISO 镜像。`n`n未找到 install.wim 或 install.esd。
+Invalid ISO|无效的 ISO 镜像
+Reading image metadata...|正在读取镜像信息……
+No Windows 11 edition was found in this ISO.`n`nOnly official Windows 11 ISOs are supported.|此 ISO 中未找到 Windows 11 版本。`n`n仅支持微软官方 Windows 11 ISO 镜像。
+Not a Windows 11 ISO|不是 Windows 11 镜像
+No verified ISO found. Please select and verify an ISO first.|没有已验证的 ISO。请先选择并验证镜像。
+Not Ready|尚未准备就绪
+Modifying ISO|正在修改 ISO 镜像
+Copying ISO contents...|正在复制 ISO 内容……
+Preparing setup media...|正在准备安装介质……
+Finalizing install image...|正在完成安装镜像处理……
+Preserving install image...|正在保留安装镜像……
+Dismounting source ISO...|正在卸载源 ISO 镜像……
+Modification complete|镜像修改完成
+An error occurred during install.wim modification:`n`n$_|修改 install.wim 时发生错误：`n`n$_
+Modification Error|镜像修改出错
+A previous WinUtil ISO working directory was found:`n`n$($existingWorkDir.FullName)`n`n(Last modified: $modified)`n`nThe output step has been restored so you can save the already-modified image.`n`nClick 'Start Over' there if you want to start over.|发现之前的 WinUtil 镜像工作目录：`n`n$($existingWorkDir.FullName)`n`n（上次修改时间：$modified）`n`n已恢复输出步骤，可保存之前修改过的镜像。`n`n如需重新制作，请点击“重新开始”。
+Existing Work Found|发现已有工作文件
+This will delete the temporary working directory:`n`n$workDir`n`nAnd reset the interface back to the start.`n`nContinue?|此操作会删除临时工作目录：`n`n$workDir`n`n并将界面重置到第一步。`n`n是否继续？
+Start Over|重新开始
+Cleaning up|正在清理
+Dismounting WIM image...|正在卸载 WIM 镜像……
+Running DISM cleanup...|正在运行 DISM 清理……
+Scanning files...|正在扫描文件……
+Deleting files in $($f.Directory.Name)... ($deleted / $total)|正在删除 $($f.Directory.Name) 中的文件……（$deleted / $total）
+Resetting UI...|正在重置界面……
+No ISO selected...|尚未选择 ISO……
+Ready. Please select a Windows 11 ISO to begin.|准备就绪。请选择 Windows 11 ISO 镜像。
+No modified ISO content found.  Please run the modification step first.|未找到修改后的镜像内容。请先完成镜像修改步骤。
+No modified ISO content found. Please run the modification step first.|未找到修改后的镜像内容。请先完成镜像修改步骤。
+Save Modified Windows 11 ISO|保存修改后的 Windows 11 ISO 镜像
+Building ISO|正在生成 ISO 镜像
+Building ISO...|正在生成 ISO 镜像……
+oscdimg.exe could not be found or installed automatically.`n`nPlease install it manually:`n  winget install -e --id Microsoft.OSCDIMG`n`nOr install the Windows ADK from:`nhttps://learn.microsoft.com/windows-hardware/get-started/adk-install|未找到 oscdimg.exe，且无法自动安装。`n`n请手动运行以下命令安装：`n  winget install -e --id Microsoft.OSCDIMG`n`n或从以下页面安装 Windows ADK：`nhttps://learn.microsoft.com/windows-hardware/get-started/adk-install
+oscdimg Not Found|未找到 oscdimg
+ISO exported|ISO 镜像已导出
+ISO saved to $OutputISO|ISO 镜像已保存到 $OutputISO
+ISO exported successfully!`n`n$outputISO|ISO 镜像导出成功！`n`n$outputISO
+Export Complete|导出完成
+ISO export failed:`n`n$_|ISO 镜像导出失败：`n`n$_
+This ISO uses an install.esd file that is $esdSizeMB MB. WinUtil's FAT32 USB format cannot store files larger than 4 GB.`n`nExport an ISO instead or use media with install.wim.|此镜像的 install.esd 文件为 $esdSizeMB MB。WinUtil 使用的 FAT32 U 盘格式无法保存大于 4 GB 的单个文件。`n`n请改为导出 ISO，或使用包含 install.wim 的安装介质。
+USB Creation Not Supported|不支持制作此启动 U 盘
+Please select a USB drive from the dropdown.|请从下拉列表中选择一个 U 盘。
+No Drive Selected|尚未选择驱动器
+ALL data on Disk $diskNum ($($targetDisk.FriendlyName), $sizeGB GB) will be PERMANENTLY ERASED.`n`nAre you sure you want to continue?|磁盘 $diskNum（$($targetDisk.FriendlyName)，$sizeGB GB）上的所有数据都将被永久清除！`n`n确定要继续吗？
+Confirm USB Erase|确认清空 U 盘
+Writing USB drive|正在写入 U 盘
+Formatting USB drive...|正在格式化 U 盘……
+Formatting USB partition...|正在格式化 U 盘分区……
+Assigning drive letters...|正在分配盘符……
+Copying Windows 11 files to USB...|正在将 Windows 11 文件复制到 U 盘……
+Finalising USB drive...|正在完成 U 盘制作……
+USB write complete|U 盘写入完成
+Disk $DiskNumber is ready to boot from.|磁盘 $DiskNumber 已可用于启动。
+USB drive created successfully!`n`nYou can now boot from this drive to install Windows 11.|启动 U 盘制作成功！`n`n现在可以从此 U 盘启动并安装 Windows 11。
+USB Ready|启动 U 盘已就绪
+USB write failed:`n`n$_|U 盘写入失败：`n`n$_
+USB Write Error|U 盘写入错误
+Free and Open Source Software|自由及开源软件
+$blockedBy is still running. Wait for it to finish before starting another action.|$blockedBy 仍在运行，请等待完成后再开始其他操作。
+$JobName finished with $newErrors error(s)|$JobName 已结束，出现 $newErrors 个错误
+$JobName finished with $newWarnings warning(s)|$JobName 已结束，出现 $newWarnings 个警告
+$JobName finished|$JobName 已完成
+$JobName failed|$JobName 执行失败
+$Name could not start|无法启动 $Name
+Running: $running|正在运行：$running
+Nothing running|当前没有运行中的任务
+Run sooner|提前执行
+Run later|延后执行
+Internet connection required for installing applications.|安装软件需要连接互联网。
+Install or Upgrade $($appObject.content)|安装或升级 $($appObject.content)
+Uninstall $($appObject.content)|卸载 $($appObject.content)
+Open the application's website in your default browser`n$($appObject.link)|使用默认浏览器打开软件官网`n$($appObject.link)
+No AppX Package selected|尚未选择预装应用包
+Installing AppX packages|正在安装预装应用包
+Installing $($app.Content) ($position/$totalPackages)|正在安装 $($app.Content)（$position/$totalPackages）
+Removing AppX packages|正在移除预装应用包
+Removing $($app.Content) ($position/$total)|正在移除 $($app.Content)（$position/$total）
+Removed $($app.Content) ($position/$total)|已移除 $($app.Content)（$position/$total）
+Removing provisioned AppX packages|正在移除预配的应用包
+Also include the last 7 days of WinUtil logs? The companion file contains raw logs and may include local paths, commands, and error details. Review it before sharing.|是否同时导出最近 7 天的 WinUtil 日志？附带文件包含原始日志，可能涉及本地路径、命令和错误详情，请在分享前检查。
+Environment Report|环境报告
+Export Environment Report|导出环境报告
+A logs file already exists at:`n$logsPath`n`nChoose another report filename or include and replace the existing logs.|以下位置已有日志文件：`n$logsPath`n`n请选择其他报告文件名，或勾选导出日志并替换现有文件。
+A logs file already exists at:`n$logsPath`n`nReplace it?|以下位置已有日志文件：`n$logsPath`n`n是否替换？
+Exporting environment report|正在导出环境报告
+Collecting environment report|正在收集环境信息
+Collecting recent WinUtil logs|正在收集最近的 WinUtil 日志
+Writing environment export|正在写入环境报告
+Environment export completed|环境报告导出完成
+The environment report could not be exported. $($_.Exception.Message)|环境报告导出失败。$($_.Exception.Message)
+No Windows Feature selected|尚未选择 Windows 功能
+Installing Windows features|正在安装 Windows 功能
+Installing $feature ($completed/$total)|正在安装 $feature（$completed/$total）
+Installed $feature ($completed/$total)|已安装 $feature（$completed/$total）
+Stock settings loaded.`n Please reboot your computer|已恢复默认设置。`n请重新启动电脑。
+Reset Windows Update|重置 Windows 更新
+Repairing WinGet|正在修复 WinGet
+Checking what is already installed|正在检查已安装的项目
+No settings are selected to export. Please select at least one app, tweak, toggle, feature, or AppX package before exporting.|尚未选择要导出的设置。请至少选择一个软件、系统调整、开关、Windows 功能或预装应用包，再进行导出。
+Nothing to Export|没有可导出的内容
+The selected file contains no settings to import. No changes have been made.|所选文件中没有可导入的设置，未进行任何修改。
+Empty Configuration|空配置文件
+This legacy configuration contains no settings supported by this version of WinUtil. No changes have been made.|此旧版配置中没有当前 WinUtil 版本支持的设置，未进行任何修改。
+Unsupported Legacy Configuration|不支持的旧版配置
+Supported settings were imported. The following retired settings were skipped:`n`n$skippedDisplay|已导入受支持的设置，以下已停用的设置已跳过：`n`n$skippedDisplay
+Legacy Configuration Partially Imported|旧版配置已部分导入
+Please select the program(s) to install or upgrade.|请选择要安装或升级的软件。
+Installing apps|正在安装软件
+Installing $program ($position/$totalPackages)|正在安装 $program（$position/$totalPackages）
+Installed $program ($completedPackages/$totalPackages)|已安装 $program（$completedPackages/$totalPackages）
+Installing Chocolatey packages ($position/$totalPackages)|正在安装 Chocolatey 软件包（$position/$totalPackages）
+Installed Chocolatey packages ($completedPackages/$totalPackages)|已安装 Chocolatey 软件包（$completedPackages/$totalPackages）
+Preparing Chocolatey|正在准备 Chocolatey
+Upgrading all Chocolatey packages|正在升级全部 Chocolatey 软件包
+Preparing WinGet|正在准备 WinGet
+Upgrading all WinGet packages|正在升级全部 WinGet 软件包
+Downloading O&O ShutUp10++|正在下载 O&O ShutUp10++
+Downloading O&O ShutUp10++ ($progress)|正在下载 O&O ShutUp10++（$progress）
+Launching O&O ShutUp10++|正在启动 O&O ShutUp10++
+No toggles are selected.|尚未选择任何开关。
+Applying toggles|正在应用开关设置
+Applying $toggle ($($completed + 1)/$total)|正在应用 $toggle（$($completed + 1)/$total）
+Please check the tweaks you wish to perform.|请勾选要执行的系统调整。
+Applying tweaks|正在应用系统调整
+Creating restore point|正在创建系统还原点
+Applying $tweakLabel ($($completedSteps + 1)/$totalSteps)|正在应用 $tweakLabel（$($completedSteps + 1)/$totalSteps）
+Custom / Unknown - select a state|自定义／未知状态，请选择
+$($_.Exception.Message) Select one of the supported states to replace these values.|$($_.Exception.Message) 请选择一种受支持的状态来替换这些值。
+Unable to apply registry state '$($selectedItem.Content)'.|无法应用注册表状态“$($selectedItem.Content)”。
+Adding the Ultimate Performance power plan|正在添加卓越性能电源计划
+Restoring the default power plans|正在恢复默认电源计划
+Please check the tweaks you wish to undo.|请勾选要撤销的系统调整。
+Undoing tweaks|正在撤销系统调整
+Undoing $tweakLabel ($($i + 1)/$total)|正在撤销 $tweakLabel（$($i + 1)/$total）
+Please select the program(s) to uninstall|请选择要卸载的软件
+Are you sure?|确定要继续吗？
+Uninstalling apps|正在卸载软件
+Uninstalling $program ($position/$totalPackages)|正在卸载 $program（$position/$totalPackages）
+Uninstalled $program ($completedPackages/$totalPackages)|已卸载 $program（$completedPackages/$totalPackages）
+Uninstalling Chocolatey packages ($position/$totalPackages)|正在卸载 Chocolatey 软件包（$position/$totalPackages）
+Uninstalled Chocolatey packages ($completedPackages/$totalPackages)|已卸载 Chocolatey 软件包（$completedPackages/$totalPackages）
+Disabling Windows Update stops update services, disables scheduled tasks, and clears downloaded update files. Security updates will not be installed until defaults are restored. Continue?|禁用 Windows 更新会停止更新服务、禁用计划任务并清除已下载的更新文件。在恢复默认设置前，也不会安装安全更新。是否继续？
+Disable Windows Update?|是否禁用 Windows 更新？
+$($failed.Count) of $($Results.Count) package(s) failed: $names. $($reasons[0])|$($Results.Count) 个软件包中有 $($failed.Count) 个失败：$names。$($reasons[0])
+$($failed.Count) of $($Results.Count) package(s) failed: $names. See the lines above for each reason.|$($Results.Count) 个软件包中有 $($failed.Count) 个失败：$names。请查看上方各项失败原因。
+Failed to collect Windows/memory info from Win32_OperatingSystem: $($_.Exception.Message)|无法通过 Win32_OperatingSystem 收集系统和内存信息：$($_.Exception.Message)
+Failed to collect CPU info from Win32_Processor: $($_.Exception.Message)|无法通过 Win32_Processor 收集 CPU 信息：$($_.Exception.Message)
+Failed to read PowerShell execution policy: $($_.Exception.Message)|无法读取 PowerShell 执行策略：$($_.Exception.Message)
+Failed to check Chocolatey availability: $($_.Exception.Message)|无法检查 Chocolatey 是否可用：$($_.Exception.Message)
+Failed to read Chocolatey version: $($_.Exception.Message)|无法读取 Chocolatey 版本：$($_.Exception.Message)
+Failed to check WinGet availability: $($_.Exception.Message)|无法检查 WinGet 是否可用：$($_.Exception.Message)
+Failed to read WinGet version: $($_.Exception.Message)|无法读取 WinGet 版本：$($_.Exception.Message)
+Failed to check pending-reboot registry state: $($_.Exception.Message)|无法读取注册表中的待重启状态：$($_.Exception.Message)
+Failed to collect the complete tweak state for the environment report.|无法为环境报告收集完整的系统调整状态。
+Unable to install $Name because no local manifest or Microsoft Store ID is available.|无法安装 $Name：没有可用的本地清单或微软商店标识。
+Service $serviceName startup type is $($service.StartType), not $expectedType as this tweak expects; leaving it unchanged.|服务 $serviceName 的启动类型为 $($service.StartType)，与此调整预期的 $expectedType 不一致；保持原状。
+AppX provisioned package removal failed: $failureDetails|预配应用包移除失败：$failureDetails
+Environment export publish failed: $($publishError.Exception.Message) Rollback also failed: $($rollbackErrors -join ' ')|环境报告发布失败：$($publishError.Exception.Message)；回滚也失败：$($rollbackErrors -join ' ')
+Failed to load the JSON file from the specified path or URL: $_|无法从指定路径或网址加载 JSON 文件：$_
+Checking the disk for errors|正在检查磁盘错误
+Scanning protected system files|正在扫描受保护的系统文件
+Repairing the Windows image|正在修复 Windows 镜像

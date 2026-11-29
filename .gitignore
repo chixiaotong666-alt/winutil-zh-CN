@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+汉化说明.txt
+汉化自查记录.txt
+审查-*.png
+ui-strings.json
+untranslated.json
+.DS_Store
+Thumbs.db

@@ -1,0 +1,30 @@
+name: Localization checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild and compare generated script
+        shell: pwsh
+        run: |
+          $before = (Get-FileHash .\winutil-zh-CN.ps1 -Algorithm SHA256).Hash
+          python .\localize.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $after = (Get-FileHash .\winutil-zh-CN.ps1 -Algorithm SHA256).Hash
+          if ($before -ne $after) { throw 'Generated script differs from committed script' }
+      - name: Audit translation coverage and configuration differences
+        run: python .\audit-localization.py
+      - name: Verify PowerShell 5.1 and WPF
+        shell: powershell
+        run: .\tests\verify-ui.ps1
+      - name: Construct UI and verify mappings in isolation
+        shell: powershell
+        run: .\tests\review-ui.ps1

@@ -1,0 +1,50 @@
+appnavigation|WingetRadioButton|使用 WinGet 管理软件包。
+appnavigation|ChocoRadioButton|使用 Chocolatey 管理软件包。
+appnavigation|WPFCollapseAllCategories|折叠所有软件分类。
+appnavigation|WPFExpandAllCategories|展开所有软件分类。
+appnavigation|WPFClearInstallSelection|清除当前选择的软件。
+appnavigation|WPFInstallFOSSInfo|查看软件条目上自由及开源软件标记的含义。
+feature|WPFFeaturesdotnet|.NET 和 .NET Framework 是开发平台，包含构建不同类型应用所需的工具、编程语言和库。
+feature|WPFFixesNTPPool|将默认 Windows 时间服务器 time.windows.com 替换为 pool.ntp.org，以改善时间同步的准确性和可靠性。
+feature|WPFFeatureshyperv|微软的硬件虚拟化功能，用于创建和管理虚拟机。
+feature|WPFFeatureslegacymedia|启用旧版 Windows 程序所需的兼容组件。
+feature|WPFFeaturewsl|Windows 的可选功能，可直接运行 Linux 程序，无需另建虚拟机或安装双系统。
+feature|WPFFeaturenfs|启用网络文件系统（NFS），用于访问和存储网络上的文件。
+feature|WPFFeatureRegBackup|启用每日注册表备份；微软曾在 Windows 10 1803 中默认停用此功能。
+feature|WPFFeatureEnableLegacyRecovery|启用高级启动选项菜单，可进入高级故障排查模式。
+feature|WPFFeatureDisableLegacyRecovery|禁用用于进入高级故障排查模式的传统高级启动选项菜单。
+feature|WPFFeaturesSandbox|Windows 沙盒是一种轻量虚拟机，提供临时、隔离的桌面环境来运行应用和程序。
+appx|WPFAppxMicrosoft_WindowsFeedbackHub|向微软提交错误报告、功能建议和诊断数据。
+appx|WPFAppxMicrosoft_GetHelp|提供自动故障排查指南、支持文档和微软客户支持入口。
+appx|WPFAppxMicrosoft_OutlookForWindows|提供邮件管理、日历安排和联系人管理功能。
+appx|WPFAppxMSTeams|提供即时消息、视频会议、文件共享和团队协作。
+appx|WPFAppxClipchamp_Clipchamp|视频编辑器，内置模板、特效和时间线编辑工具。
+appx|WPFAppxMicrosoft_MicrosoftOfficeHub|集中访问云端 Microsoft 365 应用和最近文档的启动器与控制面板。
+appx|WPFAppxMicrosoft_ZuneMusic|播放本地音视频文件，支持播放列表管理和投屏。
+appx|WPFAppxMicrosoft_BingSearch|将必应搜索和网络服务集成到操作系统。
+appx|WPFAppxMicrosoftCorporationII_QuickAssist|通过互联网提供远程技术支持和屏幕共享。
+appx|WPFAppxMicrosoft_WindowsDevHome|开发者控制面板，用于配置开发环境、同步仓库和显示硬件小组件。
+appx|WPFAppxMicrosoft_WindowsCrossDevice|管理与配对移动设备的后台连接。移除后，可能无法使用 Windows 设置中的手机投屏、文件传输和移动热点接力等跨设备功能。
+appx|WPFAppxMicrosoft_Todos|创建、跟踪和同步个人任务、智能清单和每日提醒。
+appx|WPFAppxMicrosoft_PowerAutomateDesktop|使用低代码可视化流程来自动执行重复的工作流和桌面任务。
+appx|WPFAppxMicrosoft_YourPhone|将手机短信、通知、照片和通话同步到电脑。
+appx|WPFAppxMicrosoft_MicrosoftStickyNotes|在桌面创建快捷悬浮便笺，并在设备之间自动同步。
+appx|WPFAppxMicrosoft_WindowsSoundRecorder|通过麦克风录制和裁剪音频，并提供简单的输入控制。
+appx|WPFAppxMicrosoft_WindowsAlarms|提供世界时钟、闹钟、倒计时、秒表和专注时段功能。
+appx|WPFAppxMicrosoft_Paint|系统自带的绘图工具，提供基本图像编辑和像素级操作。
+appx|WPFAppxMicrosoft_WindowsNotepad|轻量文本编辑器，支持多标签页，用于编辑纯文本和代码片段。
+appx|WPFAppxMicrosoft_ScreenSketch|截图和录屏工具，支持标注、裁剪和文字识别（OCR）。
+appx|WPFAppxMicrosoft_Copilot|微软 AI 助手，提供问答、写作辅助和智能网络搜索。
+appx|WPFAppxMicrosoft_WindowsCalculator|提供普通、科学和程序员计算，以及单位换算。
+appx|WPFAppxMicrosoft_WindowsCamera|使用已连接的摄像头或成像设备拍摄照片和录制视频。
+appx|WPFAppxMicrosoft_WindowsPhotos|整理、查看和裁剪本地照片，提供基本颜色调整和相册功能。
+appx|WPFAppxMicrosoft_BingNews|汇总新闻头条、个性化文章和全球时事。
+appx|WPFAppxMicrosoft_BingWeather|显示本地实时天气、雷达地图以及气象预报和历史信息。
+appx|WPFAppxMicrosoft_GamingApp|管理游戏库、游戏社区和电脑 Game Pass 内容。
+appx|WPFAppxMicrosoft_XboxGamingOverlay|在游戏中显示可自定义的小组件，提供音量调节、系统监控和游戏录制。
+appx|WPFAppxMicrosoft_XboxIdentityProvider|管理 Xbox 网络身份验证和后台账户校验。警告：移除后，依赖此验证流程的其他游戏和应用也可能无法使用微软账户登录。
+appx|WPFAppxMicrosoft_XboxSpeechToTextOverlay|为游戏聊天提供系统级实时辅助字幕和语音转文字功能。
+appx|WPFAppxMicrosoft_Xbox_TCUI|提供游戏内单点登录使用的账户连接界面。警告：即使某些游戏和应用不要求安装 Xbox 应用，移除此组件仍可能导致其微软账户验证失败。
+appx|WPFAppxMicrosoft_StartExperiencesApp|为 Windows 小组件面板提供个性化新闻、天气、体育和财经内容。
+appx|WPFAppxMicrosoft_MicrosoftSolitaireCollection|微软纸牌游戏合集，包含经典纸牌、蜘蛛、空当接龙、金字塔和远古纸牌，以及每日挑战。
+appx|WPFAppxMicrosoft_ZuneVideo|默认视频播放器，以及购买或租赁影视内容的商店入口。

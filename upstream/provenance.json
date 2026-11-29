@@ -1,0 +1,8 @@
+{
+  "upstream_repository": "https://github.com/ChrisTitusTech/winutil",
+  "upstream_release": "26.11.13",
+  "upstream_commit": "74607a0613d817eeb5cb35d187b5d7b31e23f386",
+  "upstream_script_sha256": "e9d05a59d564b4fbb61fcfa1a594504a0f81e8d27c787119e72a99b57ddbe66d",
+  "license": "MIT",
+  "localization_date": "2026-11-29"
+}
