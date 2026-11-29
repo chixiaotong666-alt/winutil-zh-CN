@@ -1,4 +1,6 @@
 import re,json,pathlib,html
+import sys
+sys.stdout.reconfigure(encoding='utf-8')
 root=pathlib.Path(__file__).resolve().parent
 s=root.joinpath('upstream/winutil.ps1').read_text(encoding='utf-8-sig')
 translations={}

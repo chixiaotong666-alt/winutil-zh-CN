@@ -1,4 +1,6 @@
 import re,json,pathlib,collections,xml.etree.ElementTree as ET
+import sys
+sys.stdout.reconfigure(encoding='utf-8')
 root=pathlib.Path(__file__).resolve().parent
 original=root.joinpath('upstream/winutil.ps1').read_text(encoding='utf-8-sig')
 localized=root.joinpath('winutil-zh-CN.ps1').read_text(encoding='utf-8-sig')
